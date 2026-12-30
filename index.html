@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arisworks LLC | Custom AI Automation &amp; Scalable Architecture</title>
+  <title>Arisworks LLC | Enterprise AI Automation &amp; Scalable Architecture</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
@@ -39,14 +39,12 @@
     };
   </script>
   <style>
-    /* Subtle radial glow for hero background */
     .hero-glow {
       background-image:
         radial-gradient(circle at 20% 20%, rgba(14, 165, 233, 0.14), transparent 40%),
         radial-gradient(circle at 80% 10%, rgba(212, 175, 55, 0.08), transparent 35%),
         radial-gradient(circle at 50% 90%, rgba(2, 132, 199, 0.12), transparent 45%);
     }
-    /* Subtle grid overlay */
     .bg-grid {
       background-size: 40px 40px;
       background-image:
@@ -63,7 +61,6 @@
       <div class="flex items-center justify-between h-18 py-3">
         <!-- Brand Logo -->
         <a href="#" class="flex items-center gap-3 group">
-          <!-- Minimalist Geometric 'A' Mark inspired by Arisworks logo -->
           <div class="w-10 h-10 rounded-xl bg-navy-light border border-accent-cyan/30 flex items-center justify-center shadow-lg group-hover:border-accent-cyan/70 transition-colors">
             <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <defs>
@@ -88,15 +85,16 @@
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center gap-8">
-          <a href="#services" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">What I Offer</a>
+        <nav class="hidden md:flex items-center gap-7">
+          <a href="#work" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Case Studies &amp; ROI</a>
+          <a href="#services" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Capabilities</a>
+          <a href="#ai-in-the-wild" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">AI in the Wild</a>
           <a href="#about" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">About</a>
-          <a href="#skillset" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Skillset</a>
           <a
             href="https://calendly.com/hello-arisworks/30min"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accent-cyan hover:bg-accent-blue text-white text-sm font-semibold shadow-sm shadow-accent-cyan/25 transition-all"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-accent-cyan hover:bg-accent-blue text-white text-sm font-semibold shadow-sm shadow-accent-cyan/25 transition-all"
           >
             <span>BOOK NOW</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -127,9 +125,10 @@
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-white/10">
       <div class="px-4 py-4 space-y-2">
-        <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-white">What I Offer</a>
+        <a href="#work" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-white">Case Studies &amp; ROI</a>
+        <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-white">Capabilities</a>
+        <a href="#ai-in-the-wild" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-white">AI in the Wild</a>
         <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-white">About</a>
-        <a href="#skillset" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-white">Skillset</a>
         <a
           href="https://calendly.com/hello-arisworks/30min"
           target="_blank"
@@ -142,4 +141,560 @@
     </div>
   </header>
 
-  <!--
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section class="relative bg-navy hero-glow bg-grid overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 sm:pt-28 sm:pb-24">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-accent-gold/40 text-accent-goldLight text-xs sm:text-sm font-medium mb-8">
+          <span class="w-2 h-2 rounded-full bg-accent-gold animate-pulse"></span>
+          Public Trust Clearance &bull; Enterprise AI Systems Architecture
+        </div>
+
+        <h1 class="font-display font-extrabold text-white text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.1] mb-6">
+          Production AI Systems That
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-accent-cyan to-blue-400">
+            Protect Margin &amp; Scale Ops
+          </span>
+        </h1>
+
+        <p class="text-slate-300 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto mb-10">
+          We architect and deploy custom multi-agent systems, RAG pipelines, and serverless cloud infrastructure for organizations outgrowing manual workflows and fragile no-code tools.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href="https://calendly.com/hello-arisworks/30min"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-9 py-4 rounded-xl bg-accent-cyan hover:bg-accent-blue text-white font-semibold text-base shadow-lg shadow-accent-cyan/25 hover:shadow-accent-cyan/40 transition-all"
+          >
+            <span>BOOK NOW</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+          <a
+            href="#work"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/15 font-semibold text-base transition-all"
+          >
+            See Proven ROI &amp; Case Studies
+          </a>
+        </div>
+        <p class="text-xs text-slate-400 mt-4">
+          30-minute executive architecture review &bull; Custom engagements scoped from discovery
+        </p>
+      </div>
+
+      <div class="mt-16 sm:mt-20 pt-10 border-t border-white/10">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-1">20<span class="text-accent-cyan">+</span></div>
+            <div class="text-xs sm:text-sm text-slate-400 font-medium">Production AI Platforms Shipped</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-1">40<span class="text-accent-gold">+</span></div>
+            <div class="text-xs sm:text-sm text-slate-400 font-medium">AWS, Azure, IBM &amp; Google Certs</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-1">1,500<span class="text-accent-cyan">+</span></div>
+            <div class="text-xs sm:text-sm text-slate-400 font-medium">End-Users Scaled on Custom Backends</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-accent-gold/25">
+            <div class="font-display font-bold text-xl sm:text-2xl text-accent-gold mb-1 mt-1.5">Public Trust</div>
+            <div class="text-xs sm:text-sm text-slate-400 font-medium">Federal-Grade Security Clearance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SELECTED WORK & ROI (#work) ==================== -->
+  <section id="work" class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14 sm:mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent-blue mb-3">
+          Proven Production Impact
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy tracking-tight mb-4">
+          Four Systems Engineered for Measurable ROI
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          Real architecture deployed across commercial sales, nonprofit logistics, healthcare platforms, and adaptive AI training.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Project 1 -->
+        <article class="flex flex-col justify-between bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-accent-cyan/60 hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-5">
+              <span class="px-3 py-1 rounded-full bg-navy text-accent-gold text-xs font-semibold uppercase tracking-wider">
+                Commercial Sales Ops
+              </span>
+              <span class="text-xs font-semibold text-slate-500">Solar Solutions DC</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-navy mb-3">
+              SolarOS Intake Router &amp; Sales Intelligence
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              <strong>The Bottleneck:</strong> Sales reps lost hours manually routing inbound leads, updating Monday.com, and reviewing scattered phone and in-person call recordings with no unified performance visibility.
+            </p>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 mb-6">
+              <div class="text-xs font-bold uppercase tracking-wider text-accent-blue mb-1">Business ROI</div>
+              <p class="text-navy text-sm sm:text-base font-medium leading-relaxed">
+                Automated end-to-end lead routing into Monday.com and MS Teams while unifying Rilla speech analytics into a single executive dashboard—eliminating manual triage and turning every recorded call into live rep coaching.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-200/80">
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">AWS Lambda</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Monday.com GraphQL</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">MS Teams Webhooks</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Rilla Call Analytics</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="flex flex-col justify-between bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-accent-cyan/60 hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-5">
+              <span class="px-3 py-1 rounded-full bg-navy text-accent-cyan text-xs font-semibold uppercase tracking-wider">
+                Logistics &amp; AI Ops
+              </span>
+              <span class="text-xs font-semibold text-slate-500">Cultivating Community DC</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-navy mb-3">
+              "Floor Manager" AI Operations Platform
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              <strong>The Bottleneck:</strong> Weekly grocery distribution, donation tracking, and delivery fulfillment relied on manual coordination across spreadsheets and texts with no real-time stock visibility.
+            </p>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 mb-6">
+              <div class="text-xs font-bold uppercase tracking-wider text-accent-blue mb-1">Business ROI</div>
+              <p class="text-navy text-sm sm:text-base font-medium leading-relaxed">
+                Deployed a full-stack QR-code pre-order and live inventory platform with automated donation updates and AI-generated operational recommendations tailored to weekly D.C. distribution demand.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-200/80">
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Streamlit</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Supabase</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Groq LLM</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="flex flex-col justify-between bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-accent-cyan/60 hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-5">
+              <span class="px-3 py-1 rounded-full bg-navy text-accent-gold text-xs font-semibold uppercase tracking-wider">
+                Platform Scale
+              </span>
+              <span class="text-xs font-semibold text-slate-500">Lavender Lotus Nonprofit</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-navy mb-3">
+              Preventative Healthcare Backend Platform
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              <strong>The Bottleneck:</strong> A growing regional healthcare nonprofit needed dependable, secure backend infrastructure capable of supporting community intake and digital services without high vendor overhead.
+            </p>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 mb-6">
+              <div class="text-xs font-bold uppercase tracking-wider text-accent-blue mb-1">Business ROI</div>
+              <p class="text-navy text-sm sm:text-base font-medium leading-relaxed">
+                Architected and directed the backend platform from launch through scale—serving <strong>1,500+ users</strong> across the Washington, D.C.–Baltimore region with reliable, custom-engineered workflows.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-200/80">
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Backend Architecture</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Cloud Infrastructure</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">SQL</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">RBAC Security</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="flex flex-col justify-between bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-accent-cyan/60 hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-5">
+              <span class="px-3 py-1 rounded-full bg-navy text-accent-cyan text-xs font-semibold uppercase tracking-wider">
+                RAG &amp; Knowledge AI
+              </span>
+              <span class="text-xs font-semibold text-slate-500">CompTIA Security+ SY0-701</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-navy mb-3">
+              Adaptive Exam &amp; Training RAG Simulator
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              <strong>The Bottleneck:</strong> Static study banks and generic LLM wrappers hallucinate technical standards and fail to adapt to an individual learner’s weak domains in real time.
+            </p>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 mb-6">
+              <div class="text-xs font-bold uppercase tracking-wider text-accent-blue mb-1">Business ROI</div>
+              <p class="text-navy text-sm sm:text-base font-medium leading-relaxed">
+                Built a grounded, low-latency RAG engine combining FAISS vector retrieval with LangChain and Groq—demonstrating the exact blueprint used for enterprise SOP assistants and internal compliance training.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-200/80">
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">LangChain</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">FAISS Vector Search</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Groq</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy/5 text-navy text-xs font-semibold">Streamlit</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. WHAT I OFFER (#services) ==================== -->
+  <section id="services" class="py-20 sm:py-28 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mx-auto text-center mb-14 sm:mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent-blue mb-3">
+          Capabilities
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy tracking-tight mb-4">
+          Engineered Systems Built for Ownership
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          Every engagement is custom-engineered from the ground up—no fragile no-code duct tape, just maintainable code and cloud infrastructure designed to scale.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div class="group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent-cyan/50 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy text-accent-cyan flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy mb-3">
+            Custom AI Agents &amp; Multi-Agent Orchestration
+          </h3>
+          <p class="text-slate-600 leading-relaxed">
+            Autonomous workflow routing and multi-step decision systems engineered with LangGraph and CrewAI to handle complex operational tasks with human-in-the-loop guardrails.
+          </p>
+        </div>
+
+        <div class="group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent-cyan/50 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy text-accent-cyan flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy mb-3">
+            RAG Pipelines &amp; Internal Knowledge Assistants
+          </h3>
+          <p class="text-slate-600 leading-relaxed">
+            High-accuracy document search, internal policy chatbots, and custom vector stores powered by your proprietary data—turning scattered files into instant, grounded answers.
+          </p>
+        </div>
+
+        <div class="group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent-cyan/50 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy text-accent-cyan flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy mb-3">
+            Backend &amp; Workflow Automation
+          </h3>
+          <p class="text-slate-600 leading-relaxed">
+            Serverless APIs, intelligent intake routers, and seamless CRM and operations integrations that replace repetitive spreadsheets and manual email follow-ups.
+          </p>
+        </div>
+
+        <div class="group bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent-cyan/50 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy text-accent-cyan flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy mb-3">
+            Cloud &amp; AI Systems Architecture
+          </h3>
+          <p class="text-slate-600 leading-relaxed">
+            Scalable AWS and Microsoft Azure infrastructure architected for reliability, observability, and security—with zero low-code shortcuts.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. AI IN THE WILD (#ai-in-the-wild) ==================== -->
+  <section id="ai-in-the-wild" class="py-20 sm:py-28 bg-navy text-white hero-glow relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-white/[0.04] border border-white/10 p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-gold/15 border border-accent-gold/40 text-accent-goldLight text-xs font-semibold uppercase tracking-wider mb-6">
+            <span>Instagram Series &bull; @arisworksllc</span>
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight mb-4">
+            Why We Built <span class="text-accent-cyan">“AI in the Wild”</span>
+          </h2>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-5">
+            Most AI strategy fails because it gets designed in a vacuum—far away from the people who actually have to use the tools every day.
+          </p>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+            On our Instagram page, we go straight to the street for unfiltered conversations with everyday professionals, operators, and founders. Seeing where real people hesitate, adapt, or lose trust helps us architect <strong>higher-adoption production systems</strong>—paired with behind-the-scenes build breakdowns and practical ops frameworks.
+          </p>
+          <a
+            href="https://www.instagram.com/arisworksllc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-accent-cyan hover:bg-accent-blue text-white font-semibold text-base shadow-lg shadow-accent-cyan/25 transition-all"
+          >
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>Follow @arisworksllc on Instagram</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-5 space-y-4">
+          <div class="p-5 rounded-2xl bg-navy-dark/80 border border-white/10">
+            <div class="text-xs font-bold uppercase tracking-wider text-accent-gold mb-1">01 &bull; Field Research</div>
+            <p class="text-white font-semibold mb-1">Unfiltered Adoption Signals</p>
+            <p class="text-slate-400 text-sm">Real street interviews showing how everyday teams actually use—and distrust—modern AI tools.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-navy-dark/80 border border-white/10">
+            <div class="text-xs font-bold uppercase tracking-wider text-accent-cyan mb-1">02 &bull; Build Breakdowns</div>
+            <p class="text-white font-semibold mb-1">Production Engineering Over Hype</p>
+            <p class="text-slate-400 text-sm">Short walkthroughs of real Python, AWS, Azure, and multi-agent architectures in action.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-navy-dark/80 border border-white/10">
+            <div class="text-xs font-bold uppercase tracking-wider text-accent-gold mb-1">03 &bull; Ops Playbooks</div>
+            <p class="text-white font-semibold mb-1">Practical Automation Frameworks</p>
+            <p class="text-slate-400 text-sm">Clear signs your business is ready to replace manual intake, scattered SOPs, and brittle reporting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. ABOUT ME (#about) ==================== -->
+  <section id="about" class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-navy p-8 sm:p-10 text-white shadow-2xl overflow-hidden">
+            <div class="absolute top-0 right-0 -mt-12 -mr-12 w-40 h-40 rounded-full bg-accent-cyan/15 blur-2xl"></div>
+            <div class="relative">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-gold/15 border border-accent-gold/40 text-accent-gold text-xs font-semibold uppercase tracking-wider mb-6">
+                Founder &amp; Principal Architect
+              </div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white mb-2">
+                Monique Bruce
+              </h3>
+              <p class="text-accent-cyan font-medium text-sm sm:text-base mb-6">
+                Arisworks LLC
+              </p>
+              <div class="space-y-3 pt-6 border-t border-white/10 text-sm text-slate-300">
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                  </svg>
+                  <span>Washington, D.C. Metro Area<br /><span class="text-slate-400 text-xs">Available for remote &amp; hybrid engagements</span></span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                  </svg>
+                  <span>Public Trust Security Clearance<br /><span class="text-slate-400 text-xs">AWS, Azure, IBM &amp; Google Certified</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent-blue mb-3">
+            About Me
+          </span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy tracking-tight mb-6">
+            Pragmatic Engineering Across High-Stakes Industries
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-5">
+            I’m a self-taught software engineer and AI systems architect who transitioned into tech in 2020. Since then, I have designed and deployed over <strong>20 production AI platforms</strong> across healthcare, aerospace, finance, e-commerce, and nonprofit sectors.
+          </p>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
+            Known for choosing custom-engineered code and cloud infrastructure over fragile no-code tools, my background includes advising early-stage startups through <strong>Loyal VC</strong> on scalable AI roadmaps, scaling backend platforms to over 1,500 users, and holding over <strong>40 technical certifications</strong> across AWS, Microsoft Azure, IBM, and Google—backed by a Public Trust security clearance.
+          </p>
+
+          <a
+            href="https://www.linkedin.com/in/monique-b-239550130/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-navy hover:bg-navy-light text-white font-semibold text-sm sm:text-base transition-colors shadow-sm"
+          >
+            <span>Need more info? Check out my LinkedIn Page.</span>
+            <svg class="w-4 h-4 text-accent-cyan" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. TECHNICAL SKILLSET (#skillset) ==================== -->
+  <section id="skillset" class="py-20 sm:py-28 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mx-auto text-center mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent-blue mb-3">
+          Architecture Stack
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-navy tracking-tight mb-4">
+          Full-Stack AI &amp; Cloud Foundations
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          A modern, battle-tested stack focused on speed, maintainability, and production readiness.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm">
+          <h3 class="font-display font-bold text-lg text-navy mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent-cyan"></span>
+            Languages &amp; Frameworks
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">Python</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">SQL</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">C++</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">TypeScript</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">React</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">FastAPI</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm">
+          <h3 class="font-display font-bold text-lg text-navy mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent-blue"></span>
+            AI &amp; Orchestration
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-1.5 rounded-lg bg-sky-50 text-sky-900 text-sm font-medium border border-sky-200">LangGraph</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-sky-50 text-sky-900 text-sm font-medium border border-sky-200">CrewAI</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-sky-50 text-sky-900 text-sm font-medium border border-sky-200">RAG Pipelines</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-sky-50 text-sky-900 text-sm font-medium border border-sky-200">Multi-Agent Systems</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-sky-50 text-sky-900 text-sm font-medium border border-sky-200">Groq</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-sky-50 text-sky-900 text-sm font-medium border border-sky-200">Vector Search (FAISS)</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm md:col-span-2 lg:col-span-1">
+          <h3 class="font-display font-bold text-lg text-navy mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent-gold"></span>
+            Cloud &amp; Data Infrastructure
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">AWS (Lambda, Bedrock)</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">Microsoft Azure</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">Databricks</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">Supabase</span>
+            <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy text-sm font-medium border border-slate-200">Streamlit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-navy text-white px-6 py-5 sm:px-8 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4 border border-accent-gold/30">
+        <div class="flex items-center gap-3 text-center sm:text-left">
+          <div class="hidden sm:flex w-10 h-10 rounded-full bg-accent-gold/15 border border-accent-gold/40 items-center justify-center shrink-0">
+            <svg class="w-5 h-5 text-accent-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-display font-bold text-base sm:text-lg text-white">
+              Engineering Approach: <span class="text-accent-gold">Custom Code First</span>
+            </p>
+            <p class="text-slate-300 text-sm">
+              Built for ownership, security, and scale — no low-code or no-code shortcuts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. CALL-TO-ACTION FOOTER (#connect) ==================== -->
+  <footer id="connect" class="bg-navy text-white hero-glow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 text-center">
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-5">
+        Ready to Build Your Next Production System?
+      </h2>
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+        Schedule a 30-minute executive architecture review to map your highest-leverage workflow bottleneck and define a clear build roadmap.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="https://calendly.com/hello-arisworks/30min"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-9 py-4 rounded-xl bg-accent-cyan hover:bg-accent-blue text-white font-semibold text-base sm:text-lg shadow-lg shadow-accent-cyan/25 hover:shadow-accent-cyan/40 transition-all"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+          </svg>
+          <span>BOOK NOW</span>
+        </a>
+        <a
+          href="https://www.instagram.com/arisworksllc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/15 font-semibold text-base sm:text-lg transition-all"
+        >
+          <span>@arisworksllc</span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/monique-b-239550130/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/15 font-semibold text-base sm:text-lg transition-all"
+        >
+          <span>LinkedIn</span>
+        </a>
+      </div>
+
+      <div class="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+        <p>&copy; 2026 Arisworks LLC. All rights reserved.</p>
+        <p class="text-slate-500">Washington, D.C. Metro Area &bull; hello@arisworks.co</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Toggle Script -->
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
+      const links = document.querySelectorAll('.mobile-nav-link');
+
+      if (!btn || !menu) return;
+
+      function toggleMenu() {
+        const isHidden = menu.classList.contains('hidden');
+        menu.classList.toggle('hidden');
+        openIcon.classList.toggle('hidden', isHidden);
+        closeIcon.classList.toggle('hidden', !isHidden);
+        btn.setAttribute('aria-expanded', String(isHidden));
+      }
+
+      btn.addEventListener('click', toggleMenu);
+
+      links.forEach((link) => {
+        link.addEventListener('click', () => {
+          if (!menu.classList.contains('hidden')) {
+            toggleMenu();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
