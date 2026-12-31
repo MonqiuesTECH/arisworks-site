@@ -130,7 +130,7 @@
       <div class="max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-accent-gold/40 text-accent-goldLight text-xs sm:text-sm font-medium mb-6">
           <span class="w-2 h-2 rounded-full bg-accent-gold animate-pulse" aria-hidden="true"></span>
-          Public Trust Clearance &bull; Turnkey Production Systems
+          Public Trust Clearance &bull; Turnkey Production Systems ($35K&ndash;$200K)
         </div>
 
         <h1 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-white leading-[1.12]">
@@ -142,7 +142,7 @@
         </h1>
 
         <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-          Review these four executive walkthroughs before our call. Each blueprint represents a fully deployed, governed, source-code-owned system—engineered to eliminate manual overhead without recurring agency lock-in.
+          Review these four executive walkthroughs and investment tiers before our call. Each blueprint represents a fully deployed, governed, source-code-owned system—engineered to eliminate manual overhead without recurring agency lock-in.
         </p>
 
         <!-- Filter Bar -->
@@ -155,6 +155,24 @@
             aria-pressed="true"
           >
             All <span class="ml-1 opacity-80 text-xs">4</span>
+          </button>
+          <button
+            type="button"
+            data-filter="agent"
+            onclick="filterDemos('agent')"
+            class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all duration-200 bg-white/5 text-slate-200 border-white/15 hover:bg-white/10 hover:border-accent-cyan/50 hover:text-white"
+            aria-pressed="false"
+          >
+            Custom AI Agent
+          </button>
+          <button
+            type="button"
+            data-filter="compliance"
+            onclick="filterDemos('compliance')"
+            class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all duration-200 bg-white/5 text-slate-200 border-white/15 hover:bg-white/10 hover:border-accent-cyan/50 hover:text-white"
+            aria-pressed="false"
+          >
+            Compliance &amp; Finance
           </button>
           <button
             type="button"
@@ -174,24 +192,6 @@
           >
             Ops &amp; Control Tower
           </button>
-          <button
-            type="button"
-            data-filter="compliance"
-            onclick="filterDemos('compliance')"
-            class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all duration-200 bg-white/5 text-slate-200 border-white/15 hover:bg-white/10 hover:border-accent-cyan/50 hover:text-white"
-            aria-pressed="false"
-          >
-            Compliance &amp; Finance
-          </button>
-          <button
-            type="button"
-            data-filter="agent"
-            onclick="filterDemos('agent')"
-            class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all duration-200 bg-white/5 text-slate-200 border-white/15 hover:bg-white/10 hover:border-accent-cyan/50 hover:text-white"
-            aria-pressed="false"
-          >
-            Custom AI Agent
-          </button>
         </div>
       </div>
     </div>
@@ -203,10 +203,10 @@
     <!-- ==================== 3. CURATED EXECUTIVE BRIEFING CARDS ==================== -->
     <section id="demo-grid" class="space-y-8 sm:space-y-12" aria-label="Video Demonstrations">
 
-      <!-- Card 1: AI Sales Manager (Solar Solutions) -->
+      <!-- Card 1: Custom AI Agent — Social, Email, Operations & CRM -->
       <article
-        id="briefing-sales"
-        data-category="sales"
+        id="briefing-agent"
+        data-category="agent"
         class="demo-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-accent-cyan/50"
       >
         <div class="grid grid-cols-1 lg:grid-cols-12">
@@ -219,19 +219,19 @@
               preload="metadata"
               playsinline
             >
-              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4" />
               Your browser does not support HTML5 video playback.
             </video>
 
             <button
               type="button"
               onclick="startDemoVideo('video-1', this)"
-              aria-label="Play AI Sales Manager walkthrough"
+              aria-label="Play Custom AI Agent walkthrough"
               class="poster-overlay absolute inset-0 w-full h-full bg-navy hero-glow poster-grid flex flex-col justify-between p-6 text-left transition-opacity duration-300 focus:outline-none focus:ring-2 focus:ring-accent-cyan focus:ring-inset"
             >
               <div class="flex items-center justify-between w-full">
                 <span class="px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-sky-200 text-[10px] font-semibold uppercase tracking-[0.12em]">
-                  Revenue Ops &amp; APIs
+                  Custom AI Agent
                 </span>
                 <span class="px-2.5 py-1 rounded-md bg-navy-dark/80 border border-white/10 text-slate-200 text-[11px] font-medium tabular-nums">
                   01:30
@@ -258,43 +258,43 @@
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-accent-blue">
-                  Zero-Trust Sales &amp; CRM Engine
+                  Governed Multi-Channel Operator &bull; 6&ndash;10 Weeks
                 </span>
-                <span class="text-xs font-semibold text-navy bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
-                  Typical Build: 6&ndash;10 Weeks
+                <span class="text-xs font-bold text-navy bg-amber-50 border border-amber-300 px-3 py-1 rounded-full">
+                  Investment: $75K&ndash;$150K
                 </span>
               </div>
 
               <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-navy leading-snug">
-                AI Sales Manager &amp; Real-Time CRM Reconciliation
+                Custom AI Agent &mdash; Social, Email, Operations &amp; CRM
               </h2>
 
               <!-- Executive Metrics Bar -->
               <div class="mt-4 grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
                 <div>
-                  <div class="text-xs sm:text-sm font-bold text-navy">Real-Time</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Zero CRM Lag</div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">6 Agents</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Isolated Virtual Keys</div>
                 </div>
                 <div class="border-x border-slate-200">
-                  <div class="text-xs sm:text-sm font-bold text-navy">Zero-Trust</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Sanitized Per-Rep Data</div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">Kill Switches</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Per-Bot &amp; Global Halt</div>
                 </div>
                 <div>
-                  <div class="text-xs sm:text-sm font-bold text-navy">Full IP</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">You Own the Code</div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">Token Caps</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Hard Spend Ceilings</div>
                 </div>
               </div>
 
               <p class="mt-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-                Uses <strong class="text-navy">AWS Lambda in a zero-trust architecture</strong> to trigger targeted GraphQL queries, reconcile closed deals against a master QA board in real time, and normalize encrypted SharePoint, Power BI, and Microsoft Graph API call logs into uniquely sanitized per-rep dashboards.
+                A governed <strong class="text-navy">6-agent control plane</strong> spanning Instagram, LinkedIn, Gmail, CRM, Financial Compliance, and AI Sales Recon—built with per-agent kill switches, live task overrides, adjustable token caps, indirect prompt-injection quarantine, and an immutable audit log.
               </p>
 
               <!-- Stack & Governance Chips -->
               <div class="mt-4 flex flex-wrap gap-2">
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">AWS Lambda</span>
-                <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-900 text-xs font-medium border border-sky-200">GraphQL &amp; MS Graph</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">SharePoint &amp; Power BI</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Zero-Trust</span>
+                <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-900 text-xs font-medium border border-sky-200">LangGraph / CrewAI</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Kill Switches</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Injection Firewall</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">HITL Gates</span>
               </div>
             </div>
 
@@ -303,12 +303,12 @@
                 <svg class="w-4 h-4 text-accent-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
-                <span>Eliminates brittle no-code zaps &amp; protects rep-level data.</span>
+                <span>Full source ownership, zero recurring seat tax or runaway token loops.</span>
               </div>
 
               <button
                 type="button"
-                onclick="copyProjectLink('briefing-sales', this)"
+                onclick="copyProjectLink('briefing-agent', this)"
                 class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-navy hover:bg-accent-cyan text-white text-xs font-semibold transition-colors shadow-sm"
               >
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -321,10 +321,10 @@
         </div>
       </article>
 
-      <!-- Card 2: Warehouse Inventory Bot (Ops Control Tower) -->
+      <!-- Card 2: Financial Compliance & Automated Reporting Assistant -->
       <article
-        id="briefing-ops"
-        data-category="ops"
+        id="briefing-compliance"
+        data-category="compliance"
         class="demo-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-accent-cyan/50"
       >
         <div class="grid grid-cols-1 lg:grid-cols-12">
@@ -337,19 +337,19 @@
               preload="metadata"
               playsinline
             >
-              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4" />
+              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" type="video/mp4" />
               Your browser does not support HTML5 video playback.
             </video>
 
             <button
               type="button"
               onclick="startDemoVideo('video-2', this)"
-              aria-label="Play Warehouse Inventory Bot walkthrough"
+              aria-label="Play Financial Compliance Assistant walkthrough"
               class="poster-overlay absolute inset-0 w-full h-full bg-navy-light hero-glow poster-grid flex flex-col justify-between p-6 text-left transition-opacity duration-300 focus:outline-none focus:ring-2 focus:ring-accent-cyan focus:ring-inset"
             >
               <div class="flex items-center justify-between w-full">
                 <span class="px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-sky-200 text-[10px] font-semibold uppercase tracking-[0.12em]">
-                  Ops &amp; Control Tower
+                  Compliance &amp; Finance
                 </span>
                 <span class="px-2.5 py-1 rounded-md bg-navy-dark/80 border border-white/10 text-slate-200 text-[11px] font-medium tabular-nums">
                   01:30
@@ -376,128 +376,10 @@
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-accent-blue">
-                  Real-Time Operations Control Tower
+                  Regulated AI &amp; Audit Automation &bull; 8&ndash;12 Weeks
                 </span>
-                <span class="text-xs font-semibold text-navy bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
-                  Typical Build: 6&ndash;10 Weeks
-                </span>
-              </div>
-
-              <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-navy leading-snug">
-                Autonomous Warehouse &amp; Inventory Control System
-              </h2>
-
-              <!-- Executive Metrics Bar -->
-              <div class="mt-4 grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
-                <div>
-                  <div class="text-xs sm:text-sm font-bold text-navy">90% Fewer</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Tracking Errors</div>
-                </div>
-                <div class="border-x border-slate-200">
-                  <div class="text-xs sm:text-sm font-bold text-navy">40% Faster</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Reconciliation</div>
-                </div>
-                <div>
-                  <div class="text-xs sm:text-sm font-bold text-navy">25% Fewer</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Stockouts</div>
-                </div>
-              </div>
-
-              <p class="mt-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-                Replaces fragmented spreadsheets and manual floor counts with a <strong class="text-navy">single operational source of truth</strong>—integrating live stock feeds, automated exception alerts, and AI-assisted replenishment forecasts with zero per-seat SaaS fees.
-              </p>
-
-              <!-- Stack & Governance Chips -->
-              <div class="mt-4 flex flex-wrap gap-2">
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Python &amp; SQL</span>
-                <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-900 text-xs font-medium border border-sky-200">Computer Vision / IoT</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">AI Forecasting</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Role-Based Views</span>
-              </div>
-            </div>
-
-            <div class="mt-6 pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div class="flex items-start gap-2 text-xs sm:text-sm text-navy font-medium">
-                <svg class="w-4 h-4 text-accent-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-                <span>Fewer stockouts, faster handoffs &amp; executive dashboards.</span>
-              </div>
-
-              <button
-                type="button"
-                onclick="copyProjectLink('briefing-ops', this)"
-                class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-navy hover:bg-accent-cyan text-white text-xs font-semibold transition-colors shadow-sm"
-              >
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                </svg>
-                <span class="btn-label">Copy Briefing Link</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Card 3: Financial Compliance Assistant -->
-      <article
-        id="briefing-compliance"
-        data-category="compliance"
-        class="demo-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-accent-cyan/50"
-      >
-        <div class="grid grid-cols-1 lg:grid-cols-12">
-          <!-- Video Player Area -->
-          <div class="lg:col-span-5 relative bg-navy aspect-video lg:aspect-auto lg:min-h-[360px] overflow-hidden group">
-            <video
-              id="video-3"
-              class="w-full h-full object-cover"
-              controls
-              preload="metadata"
-              playsinline
-            >
-              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" type="video/mp4" />
-              Your browser does not support HTML5 video playback.
-            </video>
-
-            <button
-              type="button"
-              onclick="startDemoVideo('video-3', this)"
-              aria-label="Play Financial Compliance Assistant walkthrough"
-              class="poster-overlay absolute inset-0 w-full h-full bg-navy hero-glow poster-grid flex flex-col justify-between p-6 text-left transition-opacity duration-300 focus:outline-none focus:ring-2 focus:ring-accent-cyan focus:ring-inset"
-            >
-              <div class="flex items-center justify-between w-full">
-                <span class="px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-sky-200 text-[10px] font-semibold uppercase tracking-[0.12em]">
-                  Compliance &amp; Finance
-                </span>
-                <span class="px-2.5 py-1 rounded-md bg-navy-dark/80 border border-white/10 text-slate-200 text-[11px] font-medium tabular-nums">
-                  01:30
-                </span>
-              </div>
-
-              <div class="flex items-center justify-center my-auto">
-                <div class="w-16 h-16 rounded-full bg-accent-cyan text-white flex items-center justify-center shadow-lg shadow-accent-cyan/30 transition-transform duration-200 group-hover:scale-105 group-hover:bg-accent-blue">
-                  <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                </div>
-              </div>
-
-              <div class="flex items-center justify-between w-full text-[11px] text-slate-400 font-medium">
-                <span>BRIEFING // 03</span>
-                <span class="text-accent-gold font-semibold">Play walkthrough &rarr;</span>
-              </div>
-            </button>
-          </div>
-
-          <!-- Card Content -->
-          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-9 flex flex-col justify-between">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-accent-blue">
-                  Regulated AI &amp; Audit Automation
-                </span>
-                <span class="text-xs font-semibold text-navy bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
-                  Typical Build: 8&ndash;12 Weeks
+                <span class="text-xs font-bold text-navy bg-amber-50 border border-amber-300 px-3 py-1 rounded-full">
+                  Investment: $75K&ndash;$200K
                 </span>
               </div>
 
@@ -557,10 +439,128 @@
         </div>
       </article>
 
-      <!-- Card 4: Custom Autonomous AI Agent (Social, Email, Ops & CRM) -->
+      <!-- Card 3: AI Sales Manager & Real-Time CRM Reconciliation -->
       <article
-        id="briefing-agent"
-        data-category="agent"
+        id="briefing-sales"
+        data-category="sales"
+        class="demo-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-accent-cyan/50"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Video Player Area -->
+          <div class="lg:col-span-5 relative bg-navy aspect-video lg:aspect-auto lg:min-h-[360px] overflow-hidden group">
+            <video
+              id="video-3"
+              class="w-full h-full object-cover"
+              controls
+              preload="metadata"
+              playsinline
+            >
+              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video playback.
+            </video>
+
+            <button
+              type="button"
+              onclick="startDemoVideo('video-3', this)"
+              aria-label="Play AI Sales Manager walkthrough"
+              class="poster-overlay absolute inset-0 w-full h-full bg-navy hero-glow poster-grid flex flex-col justify-between p-6 text-left transition-opacity duration-300 focus:outline-none focus:ring-2 focus:ring-accent-cyan focus:ring-inset"
+            >
+              <div class="flex items-center justify-between w-full">
+                <span class="px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-sky-200 text-[10px] font-semibold uppercase tracking-[0.12em]">
+                  Revenue Ops &amp; APIs
+                </span>
+                <span class="px-2.5 py-1 rounded-md bg-navy-dark/80 border border-white/10 text-slate-200 text-[11px] font-medium tabular-nums">
+                  01:30
+                </span>
+              </div>
+
+              <div class="flex items-center justify-center my-auto">
+                <div class="w-16 h-16 rounded-full bg-accent-cyan text-white flex items-center justify-center shadow-lg shadow-accent-cyan/30 transition-transform duration-200 group-hover:scale-105 group-hover:bg-accent-blue">
+                  <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between w-full text-[11px] text-slate-400 font-medium">
+                <span>BRIEFING // 03</span>
+                <span class="text-accent-gold font-semibold">Play walkthrough &rarr;</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Card Content -->
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-9 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-accent-blue">
+                  Zero-Trust Sales &amp; CRM Engine &bull; 6&ndash;10 Weeks
+                </span>
+                <span class="text-xs font-bold text-navy bg-amber-50 border border-amber-300 px-3 py-1 rounded-full">
+                  Investment: $50K&ndash;$120K
+                </span>
+              </div>
+
+              <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-navy leading-snug">
+                AI Sales Manager &amp; Real-Time CRM Reconciliation
+              </h2>
+
+              <!-- Executive Metrics Bar -->
+              <div class="mt-4 grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">Real-Time</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Zero CRM Lag</div>
+                </div>
+                <div class="border-x border-slate-200">
+                  <div class="text-xs sm:text-sm font-bold text-navy">Zero-Trust</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Sanitized Per-Rep Data</div>
+                </div>
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">Full IP</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">You Own the Code</div>
+                </div>
+              </div>
+
+              <p class="mt-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+                Uses <strong class="text-navy">AWS Lambda in a zero-trust architecture</strong> to trigger targeted GraphQL queries, reconcile closed deals against a master QA board in real time, and normalize encrypted SharePoint, Power BI, and Microsoft Graph API call logs into uniquely sanitized per-rep dashboards.
+              </p>
+
+              <!-- Stack & Governance Chips -->
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">AWS Lambda</span>
+                <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-900 text-xs font-medium border border-sky-200">GraphQL &amp; MS Graph</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">SharePoint &amp; Power BI</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Zero-Trust</span>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-start gap-2 text-xs sm:text-sm text-navy font-medium">
+                <svg class="w-4 h-4 text-accent-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>Eliminates brittle no-code zaps &amp; protects rep-level data.</span>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyProjectLink('briefing-sales', this)"
+                class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-navy hover:bg-accent-cyan text-white text-xs font-semibold transition-colors shadow-sm"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span class="btn-label">Copy Briefing Link</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4: Autonomous Warehouse & Inventory Control System -->
+      <article
+        id="briefing-ops"
+        data-category="ops"
         class="demo-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-accent-cyan/50"
       >
         <div class="grid grid-cols-1 lg:grid-cols-12">
@@ -573,19 +573,19 @@
               preload="metadata"
               playsinline
             >
-              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4" />
+              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4" />
               Your browser does not support HTML5 video playback.
             </video>
 
             <button
               type="button"
               onclick="startDemoVideo('video-4', this)"
-              aria-label="Play Custom Autonomous AI Agent walkthrough"
+              aria-label="Play Autonomous Warehouse &amp; Inventory Control System walkthrough"
               class="poster-overlay absolute inset-0 w-full h-full bg-navy-light hero-glow poster-grid flex flex-col justify-between p-6 text-left transition-opacity duration-300 focus:outline-none focus:ring-2 focus:ring-accent-cyan focus:ring-inset"
             >
               <div class="flex items-center justify-between w-full">
                 <span class="px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-sky-200 text-[10px] font-semibold uppercase tracking-[0.12em]">
-                  Custom AI Agent
+                  Ops &amp; Control Tower
                 </span>
                 <span class="px-2.5 py-1 rounded-md bg-navy-dark/80 border border-white/10 text-slate-200 text-[11px] font-medium tabular-nums">
                   01:30
@@ -612,43 +612,43 @@
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-accent-blue">
-                  Multi-Channel Autonomous Operator
+                  Real-Time Operations Control Tower &bull; 6&ndash;10 Weeks
                 </span>
-                <span class="text-xs font-semibold text-navy bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
-                  Typical Build: 4&ndash;8 Weeks
+                <span class="text-xs font-bold text-navy bg-amber-50 border border-amber-300 px-3 py-1 rounded-full">
+                  Investment: $35K&ndash;$95K
                 </span>
               </div>
 
               <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-navy leading-snug">
-                Custom AI Agent &mdash; Social, Email, Operations &amp; CRM
+                Autonomous Warehouse &amp; Inventory Control System
               </h2>
 
               <!-- Executive Metrics Bar -->
               <div class="mt-4 grid grid-cols-3 gap-2.5 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
                 <div>
-                  <div class="text-xs sm:text-sm font-bold text-navy">24/7 Active</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Always-On Coverage</div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">90% Fewer</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Tracking Errors</div>
                 </div>
                 <div class="border-x border-slate-200">
-                  <div class="text-xs sm:text-sm font-bold text-navy">4 Channels</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Social, Email, Ops, CRM</div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">40% Faster</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Reconciliation</div>
                 </div>
                 <div>
-                  <div class="text-xs sm:text-sm font-bold text-navy">Approval Gates</div>
-                  <div class="text-[10px] sm:text-[11px] text-slate-500">Human-in-the-Loop</div>
+                  <div class="text-xs sm:text-sm font-bold text-navy">25% Fewer</div>
+                  <div class="text-[10px] sm:text-[11px] text-slate-500">Stockouts</div>
                 </div>
               </div>
 
               <p class="mt-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-                A bespoke <strong class="text-navy">multi-channel AI operator</strong> tailored to your exact workflows—handling inbound DMs and comments, triaging and drafting emails, updating CRM records, and triggering backend operations with strict approval guardrails and full action logs.
+                Replaces fragmented spreadsheets and manual floor counts with a <strong class="text-navy">single operational source of truth</strong>—combining YOLOv8 detection, pyzbar barcode reads, PaddleOCR fallback, and an air-gapped local SLM for automated replenishment with zero per-seat SaaS fees.
               </p>
 
               <!-- Stack & Governance Chips -->
               <div class="mt-4 flex flex-wrap gap-2">
-                <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-900 text-xs font-medium border border-sky-200">LangGraph / CrewAI</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Social &amp; Email APIs</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">CRM Write-Back</span>
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Guardrails &amp; Logs</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">YOLOv8 &amp; OCR</span>
+                <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-900 text-xs font-medium border border-sky-200">Local SLM</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">ERP Write-Back</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy text-xs font-medium border border-slate-200">Role-Based Views</span>
               </div>
             </div>
 
@@ -657,12 +657,12 @@
                 <svg class="w-4 h-4 text-accent-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
-                <span>Replaces repetitive admin without losing brand voice or control.</span>
+                <span>Fewer stockouts, faster handoffs &amp; executive dashboards.</span>
               </div>
 
               <button
                 type="button"
-                onclick="copyProjectLink('briefing-agent', this)"
+                onclick="copyProjectLink('briefing-ops', this)"
                 class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-navy hover:bg-accent-cyan text-white text-xs font-semibold transition-colors shadow-sm"
               >
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -683,7 +683,7 @@
         <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-8">
           <div class="max-w-2xl">
             <div class="text-[11px] font-bold uppercase tracking-[0.18em] text-accent-gold mb-2">
-              Call Agenda &amp; Engagement Standard
+              Call Agenda &amp; Engagement Standard ($35K&ndash;$200K Scope)
             </div>
             <h3 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-white">
               How we de-risk your build from day one
@@ -699,7 +699,7 @@
               </li>
               <li class="flex items-start gap-3">
                 <span class="text-xs font-bold text-accent-cyan bg-accent-cyan/10 border border-accent-cyan/30 rounded-md px-1.5 py-0.5 mt-0.5">03</span>
-                <span><strong class="text-white">Fixed Milestone Delivery:</strong> Phased rollout from working core to production sign-off, with a clear timeline and post-launch warranty.</span>
+                <span><strong class="text-white">Fixed Milestone Delivery ($35K&ndash;$200K):</strong> Phased rollout from working core to production sign-off based on integrations, security controls, and facility/channel count.</span>
               </li>
             </ul>
             <p class="mt-5 text-sm text-slate-300">
